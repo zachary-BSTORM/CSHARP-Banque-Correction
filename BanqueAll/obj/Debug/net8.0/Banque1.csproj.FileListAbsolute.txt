@@ -1,0 +1,10 @@
+C:\Users\boual\Desktop\BanqueAll\BanqueAll\obj\Debug\net8.0\Banque1.csproj.AssemblyReference.cache
+C:\Users\boual\Desktop\BanqueAll\BanqueAll\obj\Debug\net8.0\Banque1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\BanqueAll\BanqueAll\obj\Debug\net8.0\Banque1.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\BanqueAll\BanqueAll\obj\Debug\net8.0\Banque1.AssemblyInfo.cs
+C:\Users\boual\Desktop\BanqueAll\BanqueAll\obj\Debug\net8.0\Banque1.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\BanqueAll\obj\Debug\net8.0\Banque1.csproj.AssemblyReference.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\BanqueAll\obj\Debug\net8.0\Banque1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\BanqueAll\obj\Debug\net8.0\Banque1.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\BanqueAll\obj\Debug\net8.0\Banque1.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\BanqueAll\obj\Debug\net8.0\Banque1.csproj.CoreCompileInputs.cache

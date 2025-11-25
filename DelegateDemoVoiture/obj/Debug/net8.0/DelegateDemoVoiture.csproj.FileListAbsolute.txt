@@ -1,0 +1,14 @@
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\bin\Debug\net8.0\DelegateDemoVoiture.exe
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\bin\Debug\net8.0\DelegateDemoVoiture.deps.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\bin\Debug\net8.0\DelegateDemoVoiture.runtimeconfig.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\bin\Debug\net8.0\DelegateDemoVoiture.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\bin\Debug\net8.0\DelegateDemoVoiture.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\obj\Debug\net8.0\DelegateDemoVoiture.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\obj\Debug\net8.0\DelegateDemoVoiture.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\obj\Debug\net8.0\DelegateDemoVoiture.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\obj\Debug\net8.0\DelegateDemoVoiture.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\obj\Debug\net8.0\DelegateDemoVoiture.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\obj\Debug\net8.0\refint\DelegateDemoVoiture.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\obj\Debug\net8.0\DelegateDemoVoiture.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\obj\Debug\net8.0\DelegateDemoVoiture.genruntimeconfig.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemoVoiture\obj\Debug\net8.0\ref\DelegateDemoVoiture.dll

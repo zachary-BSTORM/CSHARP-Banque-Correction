@@ -1,0 +1,28 @@
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\bin\Debug\net8.0\DelegateDemo.exe
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\bin\Debug\net8.0\DelegateDemo.deps.json
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\bin\Debug\net8.0\DelegateDemo.runtimeconfig.json
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\bin\Debug\net8.0\DelegateDemo.dll
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\bin\Debug\net8.0\DelegateDemo.pdb
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.AssemblyInfo.cs
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.dll
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\obj\Debug\net8.0\refint\DelegateDemo.dll
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.pdb
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.genruntimeconfig.cache
+C:\Users\boual\Desktop\BanqueAll\DelegateDemo\obj\Debug\net8.0\ref\DelegateDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\bin\Debug\net8.0\DelegateDemo.exe
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\bin\Debug\net8.0\DelegateDemo.deps.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\bin\Debug\net8.0\DelegateDemo.runtimeconfig.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\bin\Debug\net8.0\DelegateDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\bin\Debug\net8.0\DelegateDemo.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\obj\Debug\net8.0\refint\DelegateDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\obj\Debug\net8.0\DelegateDemo.genruntimeconfig.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\DelegateDemo\obj\Debug\net8.0\ref\DelegateDemo.dll

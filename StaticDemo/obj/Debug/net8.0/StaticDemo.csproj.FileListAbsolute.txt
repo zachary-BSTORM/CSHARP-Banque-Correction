@@ -1,0 +1,28 @@
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\bin\Debug\net8.0\StaticDemo.exe
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\bin\Debug\net8.0\StaticDemo.deps.json
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\bin\Debug\net8.0\StaticDemo.runtimeconfig.json
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\bin\Debug\net8.0\StaticDemo.dll
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\bin\Debug\net8.0\StaticDemo.pdb
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.AssemblyInfo.cs
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.dll
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\obj\Debug\net8.0\refint\StaticDemo.dll
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.pdb
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.genruntimeconfig.cache
+C:\Users\boual\Desktop\BanqueAll\StaticDemo\obj\Debug\net8.0\ref\StaticDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\bin\Debug\net8.0\StaticDemo.exe
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\bin\Debug\net8.0\StaticDemo.deps.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\bin\Debug\net8.0\StaticDemo.runtimeconfig.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\bin\Debug\net8.0\StaticDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\bin\Debug\net8.0\StaticDemo.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\obj\Debug\net8.0\refint\StaticDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\obj\Debug\net8.0\StaticDemo.genruntimeconfig.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\StaticDemo\obj\Debug\net8.0\ref\StaticDemo.dll

@@ -1,0 +1,42 @@
+C:\Users\boual\Desktop\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.exe
+C:\Users\boual\Desktop\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.deps.json
+C:\Users\boual\Desktop\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.runtimeconfig.json
+C:\Users\boual\Desktop\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.dll
+C:\Users\boual\Desktop\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.pdb
+C:\Users\boual\Desktop\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.AssemblyInfo.cs
+C:\Users\boual\Desktop\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.dll
+C:\Users\boual\Desktop\BanqueAll\Banque4\obj\Debug\net8.0\refint\Banque4.dll
+C:\Users\boual\Desktop\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.pdb
+C:\Users\boual\Desktop\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.genruntimeconfig.cache
+C:\Users\boual\Desktop\BanqueAll\Banque4\obj\Debug\net8.0\ref\Banque4.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.exe
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.deps.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.runtimeconfig.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\obj\Debug\net8.0\refint\Banque4.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.genruntimeconfig.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque4\obj\Debug\net8.0\ref\Banque4.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.exe
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.deps.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.runtimeconfig.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\bin\Debug\net8.0\Banque4.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\obj\Debug\net8.0\refint\Banque4.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\obj\Debug\net8.0\Banque4.genruntimeconfig.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAllCorrection\BanqueAll\Banque4\obj\Debug\net8.0\ref\Banque4.dll

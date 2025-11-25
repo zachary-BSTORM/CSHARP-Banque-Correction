@@ -1,0 +1,8 @@
+C:\Users\boual\Desktop\BanqueAll\InterfaceDemo\obj\Debug\net8.0\InterfaceDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\BanqueAll\InterfaceDemo\obj\Debug\net8.0\InterfaceDemo.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\BanqueAll\InterfaceDemo\obj\Debug\net8.0\InterfaceDemo.AssemblyInfo.cs
+C:\Users\boual\Desktop\BanqueAll\InterfaceDemo\obj\Debug\net8.0\InterfaceDemo.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\InterfaceDemo\obj\Debug\net8.0\InterfaceDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\InterfaceDemo\obj\Debug\net8.0\InterfaceDemo.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\InterfaceDemo\obj\Debug\net8.0\InterfaceDemo.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\InterfaceDemo\obj\Debug\net8.0\InterfaceDemo.csproj.CoreCompileInputs.cache

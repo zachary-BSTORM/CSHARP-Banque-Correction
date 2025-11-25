@@ -1,0 +1,18 @@
+C:\Users\boual\Desktop\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.AssemblyInfo.cs
+C:\Users\boual\Desktop\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\bin\Debug\net8.0\Banque7.exe
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\bin\Debug\net8.0\Banque7.deps.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\bin\Debug\net8.0\Banque7.runtimeconfig.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\bin\Debug\net8.0\Banque7.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\bin\Debug\net8.0\Banque7.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\obj\Debug\net8.0\refint\Banque7.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\obj\Debug\net8.0\Banque7.genruntimeconfig.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque7\obj\Debug\net8.0\ref\Banque7.dll

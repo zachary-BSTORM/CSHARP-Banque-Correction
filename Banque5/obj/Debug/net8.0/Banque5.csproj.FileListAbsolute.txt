@@ -1,0 +1,28 @@
+C:\Users\boual\Desktop\BanqueAll\Banque5\bin\Debug\net8.0\Banque5.exe
+C:\Users\boual\Desktop\BanqueAll\Banque5\bin\Debug\net8.0\Banque5.deps.json
+C:\Users\boual\Desktop\BanqueAll\Banque5\bin\Debug\net8.0\Banque5.runtimeconfig.json
+C:\Users\boual\Desktop\BanqueAll\Banque5\bin\Debug\net8.0\Banque5.dll
+C:\Users\boual\Desktop\BanqueAll\Banque5\bin\Debug\net8.0\Banque5.pdb
+C:\Users\boual\Desktop\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.AssemblyInfo.cs
+C:\Users\boual\Desktop\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.dll
+C:\Users\boual\Desktop\BanqueAll\Banque5\obj\Debug\net8.0\refint\Banque5.dll
+C:\Users\boual\Desktop\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.pdb
+C:\Users\boual\Desktop\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.genruntimeconfig.cache
+C:\Users\boual\Desktop\BanqueAll\Banque5\obj\Debug\net8.0\ref\Banque5.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\bin\Debug\net8.0\Banque5.exe
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\bin\Debug\net8.0\Banque5.deps.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\bin\Debug\net8.0\Banque5.runtimeconfig.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\bin\Debug\net8.0\Banque5.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\bin\Debug\net8.0\Banque5.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\obj\Debug\net8.0\refint\Banque5.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\obj\Debug\net8.0\Banque5.genruntimeconfig.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\Banque5\obj\Debug\net8.0\ref\Banque5.dll

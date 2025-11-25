@@ -1,0 +1,28 @@
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\bin\Debug\net8.0\ExceptionsDemo.exe
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\bin\Debug\net8.0\ExceptionsDemo.deps.json
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\bin\Debug\net8.0\ExceptionsDemo.runtimeconfig.json
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\bin\Debug\net8.0\ExceptionsDemo.dll
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\bin\Debug\net8.0\ExceptionsDemo.pdb
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.AssemblyInfo.cs
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.dll
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\refint\ExceptionsDemo.dll
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.pdb
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.genruntimeconfig.cache
+C:\Users\boual\Desktop\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ref\ExceptionsDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\bin\Debug\net8.0\ExceptionsDemo.exe
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\bin\Debug\net8.0\ExceptionsDemo.deps.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\bin\Debug\net8.0\ExceptionsDemo.runtimeconfig.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\bin\Debug\net8.0\ExceptionsDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\bin\Debug\net8.0\ExceptionsDemo.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\refint\ExceptionsDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ExceptionsDemo.genruntimeconfig.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\ExceptionsDemo\obj\Debug\net8.0\ref\ExceptionsDemo.dll

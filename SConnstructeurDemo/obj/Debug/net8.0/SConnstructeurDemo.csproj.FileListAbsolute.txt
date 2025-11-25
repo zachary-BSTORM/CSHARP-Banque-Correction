@@ -1,0 +1,28 @@
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\bin\Debug\net8.0\SConnstructeurDemo.exe
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\bin\Debug\net8.0\SConnstructeurDemo.deps.json
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\bin\Debug\net8.0\SConnstructeurDemo.runtimeconfig.json
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\bin\Debug\net8.0\SConnstructeurDemo.dll
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\bin\Debug\net8.0\SConnstructeurDemo.pdb
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.AssemblyInfo.cs
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.dll
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\refint\SConnstructeurDemo.dll
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.pdb
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.genruntimeconfig.cache
+C:\Users\boual\Desktop\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\ref\SConnstructeurDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\bin\Debug\net8.0\SConnstructeurDemo.exe
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\bin\Debug\net8.0\SConnstructeurDemo.deps.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\bin\Debug\net8.0\SConnstructeurDemo.runtimeconfig.json
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\bin\Debug\net8.0\SConnstructeurDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\bin\Debug\net8.0\SConnstructeurDemo.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.AssemblyInfoInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.AssemblyInfo.cs
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.csproj.CoreCompileInputs.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\refint\SConnstructeurDemo.dll
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.pdb
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\SConnstructeurDemo.genruntimeconfig.cache
+C:\Users\boual\Desktop\PrepaOrientéObjet\BanqueAll (2)\BanqueAll\SConnstructeurDemo\obj\Debug\net8.0\ref\SConnstructeurDemo.dll
